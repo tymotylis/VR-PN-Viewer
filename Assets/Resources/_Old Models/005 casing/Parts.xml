@@ -1,0 +1,4683 @@
+<?xml version="1.0"?>
+<ArrayOfDisassemblyPart xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <DisassemblyPart>
+    <ID>0</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[1]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #681</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>11.448800000000119</LenX>
+    <LenY>10.666200000000004</LenY>
+    <LenZ>5</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #681</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>1</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[2]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #682</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>10</LenX>
+    <LenY>5</LenY>
+    <LenZ>11.547000000000026</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #682</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>2</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[3]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #683</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>6.5000000000000284</LenX>
+    <LenY>15.011199999999974</LenY>
+    <LenZ>13</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #683</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>3</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[4]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #684</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>6.5</LenX>
+    <LenY>15.011200000000002</LenY>
+    <LenZ>13</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #684</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>4</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>UnfoldableSheetMetal</PartType>
+    <Name>005 casing[5]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #685</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>396</LenX>
+    <LenY>485</LenY>
+    <LenZ>2243</LenZ>
+    <Thickness>2</Thickness>
+    <PnMaterialID>1</PnMaterialID>
+    <BendsCount>4</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #685</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>5</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[6]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #686</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>14.883399999999995</LenX>
+    <LenY>13.866200000000003</LenY>
+    <LenZ>6.5</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #686</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>6</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>UnfoldableSheetMetal</PartType>
+    <Name>005 casing[7]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #687</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>670</LenX>
+    <LenY>11</LenY>
+    <LenZ>28</LenZ>
+    <Thickness>2</Thickness>
+    <PnMaterialID>1</PnMaterialID>
+    <BendsCount>4</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #687</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>7</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[8]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #688</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>14.883399999999938</LenX>
+    <LenY>13.866199999999992</LenY>
+    <LenZ>6.5</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #688</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>8</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>UnfoldableSheetMetal</PartType>
+    <Name>005 casing[9]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #689</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>28</LenX>
+    <LenY>11</LenY>
+    <LenZ>600</LenZ>
+    <Thickness>2</Thickness>
+    <PnMaterialID>1</PnMaterialID>
+    <BendsCount>4</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #689</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>9</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[10]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #690</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>5</LenX>
+    <LenY>11.546999999999997</LenY>
+    <LenZ>10</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #690</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>10</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[11]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #691</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>13</LenX>
+    <LenY>6.5</LenY>
+    <LenZ>15.011199999999917</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #691</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>11</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[12]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #692</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>10</LenX>
+    <LenY>5</LenY>
+    <LenZ>11.547000000000026</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #692</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>12</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[13]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #693</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>13</LenX>
+    <LenY>6.5</LenY>
+    <LenZ>15.011199999999917</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #693</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>13</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>UnfoldableSheetMetal</PartType>
+    <Name>005 casing[14]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #694</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>40</LenX>
+    <LenY>126</LenY>
+    <LenZ>2149</LenZ>
+    <Thickness>4</Thickness>
+    <PnMaterialID>1</PnMaterialID>
+    <BendsCount>2</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #694</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>14</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[15]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #695</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>24</LenX>
+    <LenY>27.712800000000016</LenY>
+    <LenZ>13</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #695</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>15</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>UnfoldableSheetMetal</PartType>
+    <Name>005 casing[16]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #696</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>11</LenX>
+    <LenY>220</LenY>
+    <LenZ>28</LenZ>
+    <Thickness>2</Thickness>
+    <PnMaterialID>1</PnMaterialID>
+    <BendsCount>4</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #696</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>16</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[17]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #697</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>5</LenX>
+    <LenY>11.547000000000026</LenY>
+    <LenZ>10</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #697</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>17</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>UnfoldableSheetMetal</PartType>
+    <Name>005 casing[18]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #698</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>11</LenX>
+    <LenY>28</LenY>
+    <LenZ>600</LenZ>
+    <Thickness>2</Thickness>
+    <PnMaterialID>1</PnMaterialID>
+    <BendsCount>4</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #698</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>18</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[19]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #699</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>6.5000000000000284</LenX>
+    <LenY>15.011199999999974</LenY>
+    <LenZ>13</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #699</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>19</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[20]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #700</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>6.5000000000000284</LenX>
+    <LenY>15.011200000000031</LenY>
+    <LenZ>13</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #700</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>20</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[21]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #701</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>5</LenX>
+    <LenY>11.547000000000026</LenY>
+    <LenZ>10</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #701</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>21</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>FlatSheetMetal</PartType>
+    <Name>005 casing[22]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #702</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>40</LenX>
+    <LenY>75</LenY>
+    <LenZ>12</LenZ>
+    <Thickness>12</Thickness>
+    <PnMaterialID>1</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #702</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>22</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[23]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #703</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>6.5000000000000284</LenX>
+    <LenY>15.011200000000031</LenY>
+    <LenZ>13</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #703</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>23</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>UnfoldableSheetMetal</PartType>
+    <Name>005 casing[24]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #704</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>11</LenX>
+    <LenY>220</LenY>
+    <LenZ>28</LenZ>
+    <Thickness>2</Thickness>
+    <PnMaterialID>1</PnMaterialID>
+    <BendsCount>4</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #704</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>24</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[25]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #705</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>11.547000000000026</LenX>
+    <LenY>5</LenY>
+    <LenZ>10</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #705</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>25</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[26]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #706</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>13</LenX>
+    <LenY>6.5</LenY>
+    <LenZ>15.011199999999974</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #706</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>26</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[27]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #707</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>5</LenX>
+    <LenY>11.547000000000026</LenY>
+    <LenZ>10</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #707</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>27</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[28]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #708</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>10</LenX>
+    <LenY>5</LenY>
+    <LenZ>11.547000000000026</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #708</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>28</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[29]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #709</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>10</LenX>
+    <LenY>5</LenY>
+    <LenZ>11.546999999999798</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #709</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>29</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[30]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #710</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>5</LenX>
+    <LenY>11.546999999999997</LenY>
+    <LenZ>10</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #710</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>30</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[31]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #711</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>5</LenX>
+    <LenY>11.547000000000026</LenY>
+    <LenZ>10</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #711</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>31</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[32]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #712</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>11.448800000000119</LenX>
+    <LenY>10.666200000000004</LenY>
+    <LenZ>5</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #712</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>32</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[33]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #713</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>9</LenX>
+    <LenY>9</LenY>
+    <LenZ>16</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #713</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>33</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>UnfoldableSheetMetal</PartType>
+    <Name>005 casing[34]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #714</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>1546</LenX>
+    <LenY>481</LenY>
+    <LenZ>100</LenZ>
+    <Thickness>6</Thickness>
+    <PnMaterialID>1</PnMaterialID>
+    <BendsCount>4</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #714</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>34</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[35]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #715</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>9</LenX>
+    <LenY>9</LenY>
+    <LenZ>16</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #715</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>35</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[36]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #716</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>9</LenX>
+    <LenY>9</LenY>
+    <LenZ>16</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #716</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>36</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[37]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #717</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>9</LenX>
+    <LenY>9</LenY>
+    <LenZ>16</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #717</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>37</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[38]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #718</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>10</LenX>
+    <LenY>5</LenY>
+    <LenZ>11.547000000000026</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #718</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>38</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[39]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #719</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>6.5</LenX>
+    <LenY>15.011200000000031</LenY>
+    <LenZ>13</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #719</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>39</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[40]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #720</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>13</LenX>
+    <LenY>6.5</LenY>
+    <LenZ>15.011199999999917</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #720</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>40</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[41]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #721</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>11.547000000000026</LenX>
+    <LenY>5</LenY>
+    <LenZ>10</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #721</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>41</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[42]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #722</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>6.5000000000000284</LenX>
+    <LenY>15.011200000000031</LenY>
+    <LenZ>13</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #722</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>42</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[43]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #723</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>5</LenX>
+    <LenY>11.546999999999997</LenY>
+    <LenZ>10</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #723</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>43</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[44]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #724</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>13</LenX>
+    <LenY>6.5</LenY>
+    <LenZ>15.011199999999917</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #724</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>44</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[45]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #725</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>5</LenX>
+    <LenY>11.546999999999997</LenY>
+    <LenZ>10</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #725</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>45</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>UnfoldableSheetMetal</PartType>
+    <Name>005 casing[46]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #726</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>43</LenX>
+    <LenY>485</LenY>
+    <LenZ>2237</LenZ>
+    <Thickness>2</Thickness>
+    <PnMaterialID>1</PnMaterialID>
+    <BendsCount>3</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #726</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>46</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[47]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #727</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>10</LenX>
+    <LenY>5</LenY>
+    <LenZ>11.546999999999997</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #727</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>47</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[48]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #728</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>14.883399999999938</LenX>
+    <LenY>13.866200000000003</LenY>
+    <LenZ>6.5</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #728</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>48</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[49]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #729</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>11.547000000000026</LenX>
+    <LenY>5</LenY>
+    <LenZ>10</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #729</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>49</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[50]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #730</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>6.5000000000000284</LenX>
+    <LenY>15.011200000000031</LenY>
+    <LenZ>13</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #730</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>50</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>FlatSheetMetal</PartType>
+    <Name>005 casing[51]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #731</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>40</LenX>
+    <LenY>75</LenY>
+    <LenZ>12</LenZ>
+    <Thickness>12</Thickness>
+    <PnMaterialID>1</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #731</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>51</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[52]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #732</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>5</LenX>
+    <LenY>11.547000000000026</LenY>
+    <LenZ>10</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #732</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>52</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[53]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #733</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>10</LenX>
+    <LenY>5</LenY>
+    <LenZ>11.547000000000026</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #733</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>53</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[54]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #734</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>24</LenX>
+    <LenY>27.7128</LenY>
+    <LenZ>13</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #734</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>54</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>UnfoldableSheetMetal</PartType>
+    <Name>005 casing[55]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #735</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>11</LenX>
+    <LenY>220</LenY>
+    <LenZ>28</LenZ>
+    <Thickness>2</Thickness>
+    <PnMaterialID>1</PnMaterialID>
+    <BendsCount>4</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #735</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>55</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[56]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #736</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>13</LenX>
+    <LenY>6.5</LenY>
+    <LenZ>15.011199999999917</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #736</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>56</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[57]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #737</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>9.5</LenX>
+    <LenY>36</LenY>
+    <LenZ>30</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #737</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>57</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[58]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #738</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>13</LenX>
+    <LenY>6.5</LenY>
+    <LenZ>15.011199999999917</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #738</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>58</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[59]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #739</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>10</LenX>
+    <LenY>5</LenY>
+    <LenZ>11.546999999999997</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #739</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>59</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[60]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #740</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>6.5000000000000284</LenX>
+    <LenY>15.011199999999974</LenY>
+    <LenZ>13</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #740</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>60</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[61]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #741</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>6.5000000000000284</LenX>
+    <LenY>15.011200000000031</LenY>
+    <LenZ>13</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #741</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>61</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[62]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #742</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>5</LenX>
+    <LenY>11.546999999999997</LenY>
+    <LenZ>10</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #742</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>62</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[63]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #743</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>11.448800000000119</LenX>
+    <LenY>10.666200000000004</LenY>
+    <LenZ>5</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #743</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>63</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[64]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #744</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>14.883399999999998</LenX>
+    <LenY>13.866200000000049</LenY>
+    <LenZ>6.5</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #744</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>64</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>FlatSheetMetal</PartType>
+    <Name>005 casing[65]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #745</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>40</LenX>
+    <LenY>75</LenY>
+    <LenZ>12</LenZ>
+    <Thickness>12</Thickness>
+    <PnMaterialID>1</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #745</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>65</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[66]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #746</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>14.883400000000165</LenX>
+    <LenY>13.866199999999992</LenY>
+    <LenZ>6.5</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #746</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>66</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[67]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #747</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>13</LenX>
+    <LenY>6.5</LenY>
+    <LenZ>15.011199999999917</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #747</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>67</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[68]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #748</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>13</LenX>
+    <LenY>6.5</LenY>
+    <LenZ>15.011199999999917</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #748</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>68</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[69]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #749</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>6.5</LenX>
+    <LenY>15.011200000000002</LenY>
+    <LenZ>13</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #749</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>69</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[70]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #750</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>11.538800000000038</LenX>
+    <LenY>5</LenY>
+    <LenZ>10.210399999999936</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #750</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>70</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[71]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #751</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>10</LenX>
+    <LenY>5</LenY>
+    <LenZ>11.547000000000026</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #751</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>71</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[72]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #752</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>21.939399999999978</LenX>
+    <LenY>19</LenY>
+    <LenZ>10</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #752</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>72</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[73]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #753</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>5</LenX>
+    <LenY>11.547000000000026</LenY>
+    <LenZ>10</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #753</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>73</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[74]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #754</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>13</LenX>
+    <LenY>6.5</LenY>
+    <LenZ>15.011199999999917</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #754</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>74</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>FlatSheetMetal</PartType>
+    <Name>005 casing[75]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #755</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>40</LenX>
+    <LenY>75</LenY>
+    <LenZ>12</LenZ>
+    <Thickness>12</Thickness>
+    <PnMaterialID>1</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #755</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>75</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[76]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #756</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>13</LenX>
+    <LenY>6.5</LenY>
+    <LenZ>15.011199999999974</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #756</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>76</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>UnfoldableSheetMetal</PartType>
+    <Name>005 casing[77]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #757</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>128</LenX>
+    <LenY>45</LenY>
+    <LenZ>2243</LenZ>
+    <Thickness>4</Thickness>
+    <PnMaterialID>1</PnMaterialID>
+    <BendsCount>3</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #757</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>77</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[78]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #758</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>10</LenX>
+    <LenY>5</LenY>
+    <LenZ>11.547000000000026</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #758</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>78</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>FlatSheetMetal</PartType>
+    <Name>005 casing[79]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #759</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>40</LenX>
+    <LenY>75</LenY>
+    <LenZ>12</LenZ>
+    <Thickness>12</Thickness>
+    <PnMaterialID>1</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #759</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>79</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[80]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #760</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>6.5</LenX>
+    <LenY>15.011200000000031</LenY>
+    <LenZ>13</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #760</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>80</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>UnfoldableSheetMetal</PartType>
+    <Name>005 casing[81]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #761</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>70</LenX>
+    <LenY>281</LenY>
+    <LenZ>2243</LenZ>
+    <Thickness>4</Thickness>
+    <PnMaterialID>1</PnMaterialID>
+    <BendsCount>4</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #761</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>81</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[82]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #762</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>5</LenX>
+    <LenY>11.547000000000026</LenY>
+    <LenZ>10</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #762</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>82</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[83]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #763</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>5</LenX>
+    <LenY>11.547000000000026</LenY>
+    <LenZ>10</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #763</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>83</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[84]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #764</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>21.939399999999978</LenX>
+    <LenY>19</LenY>
+    <LenZ>10</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #764</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>84</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[85]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #765</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>6.5000000000000284</LenX>
+    <LenY>15.011200000000031</LenY>
+    <LenZ>13</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #765</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>85</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[86]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #766</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>14.883400000000165</LenX>
+    <LenY>13.866200000000003</LenY>
+    <LenZ>6.5</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #766</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>86</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>UnfoldableSheetMetal</PartType>
+    <Name>005 casing[87]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #767</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>50</LenX>
+    <LenY>204</LenY>
+    <LenZ>2243</LenZ>
+    <Thickness>4</Thickness>
+    <PnMaterialID>1</PnMaterialID>
+    <BendsCount>5</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #767</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>87</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[88]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #768</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>13</LenX>
+    <LenY>6.5</LenY>
+    <LenZ>15.011199999999917</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #768</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>88</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[89]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #769</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>10</LenX>
+    <LenY>5</LenY>
+    <LenZ>11.547000000000026</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #769</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>89</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[90]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #770</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>6.5000000000000284</LenX>
+    <LenY>15.011199999999974</LenY>
+    <LenZ>13</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #770</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>90</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>UnfoldableSheetMetal</PartType>
+    <Name>005 casing[91]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #771</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>723</LenX>
+    <LenY>75</LenY>
+    <LenZ>55</LenZ>
+    <Thickness>4</Thickness>
+    <PnMaterialID>1</PnMaterialID>
+    <BendsCount>1</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #771</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>91</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[92]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #772</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>21.939399999999978</LenX>
+    <LenY>19</LenY>
+    <LenZ>10</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #772</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>92</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>UnfoldableSheetMetal</PartType>
+    <Name>005 casing[93]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #773</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>50</LenX>
+    <LenY>256</LenY>
+    <LenZ>2243</LenZ>
+    <Thickness>4</Thickness>
+    <PnMaterialID>1</PnMaterialID>
+    <BendsCount>4</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #773</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>93</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[94]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #774</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>14.883400000000052</LenX>
+    <LenY>13.866200000000003</LenY>
+    <LenZ>6.5</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #774</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>94</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[95]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #775</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>13</LenX>
+    <LenY>6.5</LenY>
+    <LenZ>15.011199999999974</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #775</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>95</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[96]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #776</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>5</LenX>
+    <LenY>11.547000000000026</LenY>
+    <LenZ>10</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #776</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>96</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[97]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #777</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>10</LenX>
+    <LenY>5</LenY>
+    <LenZ>11.547000000000026</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #777</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>97</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[98]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #778</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>10</LenX>
+    <LenY>5</LenY>
+    <LenZ>11.547000000000026</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #778</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>98</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[99]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #779</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>6.5000000000000284</LenX>
+    <LenY>15.011200000000031</LenY>
+    <LenZ>13</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #779</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>99</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[100]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #780</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>6.5000000000000284</LenX>
+    <LenY>15.011200000000031</LenY>
+    <LenZ>13</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #780</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>100</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[101]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #781</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>5</LenX>
+    <LenY>11.547000000000026</LenY>
+    <LenZ>10</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #781</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>101</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[102]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #782</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>10</LenX>
+    <LenY>5</LenY>
+    <LenZ>11.547000000000026</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #782</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>102</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[103]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #783</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>24</LenX>
+    <LenY>27.7128</LenY>
+    <LenZ>13</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #783</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>103</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[104]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #784</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>24</LenX>
+    <LenY>27.712800000000016</LenY>
+    <LenZ>13</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #784</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>104</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[105]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #785</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>6.5000000000000284</LenX>
+    <LenY>15.011199999999974</LenY>
+    <LenZ>13</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #785</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>105</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>UnfoldableSheetMetal</PartType>
+    <Name>005 casing[106]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #786</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>1546</LenX>
+    <LenY>563</LenY>
+    <LenZ>166</LenZ>
+    <Thickness>6</Thickness>
+    <PnMaterialID>1</PnMaterialID>
+    <BendsCount>6</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #786</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>106</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[107]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #787</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>13</LenX>
+    <LenY>6.5</LenY>
+    <LenZ>15.011199999999917</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #787</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>107</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[108]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #788</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>6.5000000000000284</LenX>
+    <LenY>15.011199999999974</LenY>
+    <LenZ>13</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #788</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>108</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[109]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #789</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>5</LenX>
+    <LenY>11.546999999999997</LenY>
+    <LenZ>10</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #789</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>109</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[110]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #790</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>13</LenX>
+    <LenY>6.5</LenY>
+    <LenZ>15.011199999999917</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #790</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>110</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[111]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #791</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>13</LenX>
+    <LenY>6.5</LenY>
+    <LenZ>15.011199999999974</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #791</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>111</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[112]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #792</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>6.5000000000000284</LenX>
+    <LenY>15.011199999999974</LenY>
+    <LenZ>13</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #792</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>112</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[113]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #793</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>11.448800000000119</LenX>
+    <LenY>10.666200000000004</LenY>
+    <LenZ>5</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #793</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>113</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[114]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #794</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>10</LenX>
+    <LenY>5</LenY>
+    <LenZ>11.547000000000026</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #794</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>114</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[115]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #795</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>13</LenX>
+    <LenY>6.5</LenY>
+    <LenZ>15.011199999999917</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #795</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>115</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[116]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #796</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>11.538800000000038</LenX>
+    <LenY>5</LenY>
+    <LenZ>10.210399999999936</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #796</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>116</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[117]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #797</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>13</LenX>
+    <LenY>6.5</LenY>
+    <LenZ>15.011199999999917</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #797</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>117</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>FlatSheetMetal</PartType>
+    <Name>005 casing[118]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #798</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>40</LenX>
+    <LenY>75</LenY>
+    <LenZ>12</LenZ>
+    <Thickness>12</Thickness>
+    <PnMaterialID>1</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #798</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>118</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[119]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #799</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>13</LenX>
+    <LenY>6.5</LenY>
+    <LenZ>15.011199999999917</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #799</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>119</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>Unknown</PartType>
+    <Name>005 casing[120]</Name>
+    <OriginalName>005 casing</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #800</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>13</LenX>
+    <LenY>6.5</LenY>
+    <LenZ>15.011199999999917</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>005 casing .stp\005 casing\MANIFOLD_SOLID_BREP #800</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+</ArrayOfDisassemblyPart>

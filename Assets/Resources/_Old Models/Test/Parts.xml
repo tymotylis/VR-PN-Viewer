@@ -1,0 +1,81 @@
+<?xml version="1.0"?>
+<ArrayOfDisassemblyPart xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <DisassemblyPart>
+    <ID>0</ID>
+    <PartHistory>Used</PartHistory>
+    <PartType>UnfoldableSheetMetal</PartType>
+    <Name>MANIFOLD_SOLID_BREP !19005</Name>
+    <OriginalName>MANIFOLD_SOLID_BREP #19005</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #19005</OriginalGeometryName>
+    <IsAssemblyName>false</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>476</LenX>
+    <LenY>130</LenY>
+    <LenZ>340</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>a0011.stp\411088_A\MANIFOLD_SOLID_BREP #19005</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>0</OffsetX>
+        <OffsetY>0</OffsetY>
+        <OffsetZ>0</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>1</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>UnfoldableSheetMetal</PartType>
+    <Name>MANIFOLD_SOLID_BREP !21405</Name>
+    <OriginalName>MANIFOLD_SOLID_BREP #21405</OriginalName>
+    <OriginalGeometryName>MANIFOLD_SOLID_BREP #21405</OriginalGeometryName>
+    <IsAssemblyName>false</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>61.5</LenX>
+    <LenY>95</LenY>
+    <LenZ>150</LenZ>
+    <Thickness>0</Thickness>
+    <PnMaterialID>0</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>a0011.stp\411088_B\MANIFOLD_SOLID_BREP #21405</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>0</M11>
+        <M12>0</M12>
+        <M13>-1</M13>
+        <M14>0</M14>
+        <M21>1</M21>
+        <M22>0</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>-1</M32>
+        <M33>0</M33>
+        <M34>0</M34>
+        <OffsetX>159</OffsetX>
+        <OffsetY>78</OffsetY>
+        <OffsetZ>30</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+  </DisassemblyPart>
+</ArrayOfDisassemblyPart>

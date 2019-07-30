@@ -1,0 +1,563 @@
+<?xml version="1.0"?>
+<ArrayOfDisassemblyPart xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <DisassemblyPart>
+    <ID>0</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>FlatSheetMetal</PartType>
+    <Name>Corten-A 1_5 mm_0</Name>
+    <OriginalName>Corten-A 1.5 mm_0</OriginalName>
+    <OriginalGeometryName>Solid</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>199</LenX>
+    <LenY>373</LenY>
+    <LenZ>1.5</LenZ>
+    <Thickness>1.5</Thickness>
+    <PnMaterialID>1</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>791570.STP\Main assembly_Assembly\Corten-A 1.5 mm_0\Solid</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>-794.7101</OffsetX>
+        <OffsetY>-1294.2982</OffsetY>
+        <OffsetZ>154</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+    <CommonBends />
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>1</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>FlatSheetMetal</PartType>
+    <Name>Corten-A 1_5 mm_0_Duplicate_1</Name>
+    <OriginalName>Corten-A 1.5 mm_0_Duplicate_1</OriginalName>
+    <OriginalGeometryName>Solid</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>86</LenX>
+    <LenY>373</LenY>
+    <LenZ>1.5</LenZ>
+    <Thickness>1.5</Thickness>
+    <PnMaterialID>1</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>791570.STP\Main assembly_Assembly\Corten-A 1.5 mm_0_Duplicate_1\Solid</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>-1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>-1</M33>
+        <M34>0</M34>
+        <OffsetX>1161.4971</OffsetX>
+        <OffsetY>-1294.2982</OffsetY>
+        <OffsetZ>154</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+    <CommonBends />
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>2</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>FlatSheetMetal</PartType>
+    <Name>Corten-A 1_5 mm_0_Duplicate_2</Name>
+    <OriginalName>Corten-A 1.5 mm_0_Duplicate_2</OriginalName>
+    <OriginalGeometryName>Solid</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>86</LenX>
+    <LenY>373</LenY>
+    <LenZ>1.5</LenZ>
+    <Thickness>1.5</Thickness>
+    <PnMaterialID>1</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>791570.STP\Main assembly_Assembly\Corten-A 1.5 mm_0_Duplicate_2\Solid</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>-1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>-1</M33>
+        <M34>0</M34>
+        <OffsetX>-794.7101</OffsetX>
+        <OffsetY>1661.0852</OffsetY>
+        <OffsetZ>154</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+    <CommonBends />
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>3</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>UnfoldableSheetMetal</PartType>
+    <Name>Corten-A 1_5 mm_0_Duplicate_3</Name>
+    <OriginalName>Corten-A 1.5 mm_0_Duplicate_3</OriginalName>
+    <OriginalGeometryName>Solid</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>25</LenX>
+    <LenY>372.335</LenY>
+    <LenZ>480</LenZ>
+    <Thickness>1.5</Thickness>
+    <PnMaterialID>1</PnMaterialID>
+    <BendsCount>5</BendsCount>
+    <Instances>
+      <string>791570.STP\Main assembly_Assembly\Corten-A 1.5 mm_0_Duplicate_3\Solid</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>0</M11>
+        <M12>-1</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>0</M22>
+        <M23>1</M23>
+        <M24>0</M24>
+        <M31>-1</M31>
+        <M32>0</M32>
+        <M33>0</M33>
+        <M34>0</M34>
+        <OffsetX>-6.6065</OffsetX>
+        <OffsetY>-598.6096</OffsetY>
+        <OffsetZ>539.5978</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+    <CommonBends />
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>4</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>UnfoldableSheetMetal</PartType>
+    <Name>Corten-A 1_5 mm_0_Duplicate_4</Name>
+    <OriginalName>Corten-A 1.5 mm_0_Duplicate_4</OriginalName>
+    <OriginalGeometryName>Solid</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>372.335</LenX>
+    <LenY>25</LenY>
+    <LenZ>480</LenZ>
+    <Thickness>1.5</Thickness>
+    <PnMaterialID>1</PnMaterialID>
+    <BendsCount>5</BendsCount>
+    <Instances>
+      <string>791570.STP\Main assembly_Assembly\Corten-A 1.5 mm_0_Duplicate_4\Solid</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>0</M22>
+        <M23>1</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>-1</M32>
+        <M33>0</M33>
+        <M34>0</M34>
+        <OffsetX>965.3966</OffsetX>
+        <OffsetY>-6.6065</OffsetY>
+        <OffsetZ>539.5978</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+    <CommonBends />
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>5</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>FlatSheetMetal</PartType>
+    <Name>Corten-A 1_5 mm_0_Duplicate_5</Name>
+    <OriginalName>Corten-A 1.5 mm_0_Duplicate_5</OriginalName>
+    <OriginalGeometryName>Solid</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>33.880300000000034</LenX>
+    <LenY>33.880300000000034</LenY>
+    <LenZ>477</LenZ>
+    <Thickness>1.5</Thickness>
+    <PnMaterialID>1</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>791570.STP\Main assembly_Assembly\Corten-A 1.5 mm_0_Duplicate_5\Solid</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>0.7071</M11>
+        <M12>-0.7071</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>0</M22>
+        <M23>1</M23>
+        <M24>0</M24>
+        <M31>-0.7071</M31>
+        <M32>-0.7071</M32>
+        <M33>0</M33>
+        <M34>0</M34>
+        <OffsetX>-538.0217</OffsetX>
+        <OffsetY>1246.1611</OffsetY>
+        <OffsetZ>554.8267</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+    <CommonBends />
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>6</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>UnfoldableSheetMetal</PartType>
+    <Name>Corten-A 1_5 mm_0_Duplicate_6</Name>
+    <OriginalName>Corten-A 1.5 mm_0_Duplicate_6</OriginalName>
+    <OriginalGeometryName>Solid</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>25</LenX>
+    <LenY>372.335</LenY>
+    <LenZ>480</LenZ>
+    <Thickness>1.5</Thickness>
+    <PnMaterialID>1</PnMaterialID>
+    <BendsCount>5</BendsCount>
+    <Instances>
+      <string>791570.STP\Main assembly_Assembly\Corten-A 1.5 mm_0_Duplicate_6\Solid</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>0</M11>
+        <M12>1</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>0</M22>
+        <M23>1</M23>
+        <M24>0</M24>
+        <M31>1</M31>
+        <M32>0</M32>
+        <M33>0</M33>
+        <M34>0</M34>
+        <OffsetX>373.3935</OffsetX>
+        <OffsetY>965.3966</OffsetY>
+        <OffsetZ>539.5978</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+    <CommonBends />
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>7</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>UnfoldableSheetMetal</PartType>
+    <Name>Corten-A 1_5 mm_0_Duplicate_7</Name>
+    <OriginalName>Corten-A 1.5 mm_0_Duplicate_7</OriginalName>
+    <OriginalGeometryName>Solid</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>373</LenX>
+    <LenY>123.99999999999999</LenY>
+    <LenZ>30</LenZ>
+    <Thickness>1.5</Thickness>
+    <PnMaterialID>1</PnMaterialID>
+    <BendsCount>2</BendsCount>
+    <Instances>
+      <string>791570.STP\Main assembly_Assembly\Corten-A 1.5 mm_0_Duplicate_7\Solid</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>-1836.0092</OffsetX>
+        <OffsetY>-356.7798</OffsetY>
+        <OffsetZ>184</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+    <CommonBends />
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>8</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>UnfoldableSheetMetal</PartType>
+    <Name>Corten-A 1_5 mm_0_Duplicate_8</Name>
+    <OriginalName>Corten-A 1.5 mm_0_Duplicate_8</OriginalName>
+    <OriginalGeometryName>Solid</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>373</LenX>
+    <LenY>124.00000000000003</LenY>
+    <LenZ>30</LenZ>
+    <Thickness>1.5</Thickness>
+    <PnMaterialID>1</PnMaterialID>
+    <BendsCount>2</BendsCount>
+    <Instances>
+      <string>791570.STP\Main assembly_Assembly\Corten-A 1.5 mm_0_Duplicate_8\Solid</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>-1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>-1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>2202.7962</OffsetX>
+        <OffsetY>848.5668</OffsetY>
+        <OffsetZ>184</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+    <CommonBends />
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>9</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>UnfoldableSheetMetal</PartType>
+    <Name>Corten-A 1_5 mm_0_Duplicate_9</Name>
+    <OriginalName>Corten-A 1.5 mm_0_Duplicate_9</OriginalName>
+    <OriginalGeometryName>Solid</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>373</LenX>
+    <LenY>124</LenY>
+    <LenZ>30</LenZ>
+    <Thickness>1.5</Thickness>
+    <PnMaterialID>1</PnMaterialID>
+    <BendsCount>2</BendsCount>
+    <Instances>
+      <string>791570.STP\Main assembly_Assembly\Corten-A 1.5 mm_0_Duplicate_9\Solid</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>-1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>-1</M22>
+        <M23>0</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>0</M32>
+        <M33>1</M33>
+        <M34>0</M34>
+        <OffsetX>2202.7962</OffsetX>
+        <OffsetY>598.5668</OffsetY>
+        <OffsetZ>184</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+    <CommonBends />
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>10</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>UnfoldableSheetMetal</PartType>
+    <Name>Corten-A 1_5 mm_0_Duplicate_10</Name>
+    <OriginalName>Corten-A 1.5 mm_0_Duplicate_10</OriginalName>
+    <OriginalGeometryName>Solid</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>372.3349</LenX>
+    <LenY>25</LenY>
+    <LenZ>480</LenZ>
+    <Thickness>1.5</Thickness>
+    <PnMaterialID>1</PnMaterialID>
+    <BendsCount>5</BendsCount>
+    <Instances>
+      <string>791570.STP\Main assembly_Assembly\Corten-A 1.5 mm_0_Duplicate_10\Solid</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>-1</M11>
+        <M12>0</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>0</M22>
+        <M23>1</M23>
+        <M24>0</M24>
+        <M31>0</M31>
+        <M32>1</M32>
+        <M33>0</M33>
+        <M34>0</M34>
+        <OffsetX>-598.6094</OffsetX>
+        <OffsetY>373.3925</OffsetY>
+        <OffsetZ>539.5978</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+    <CommonBends />
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>11</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>FlatSheetMetal</PartType>
+    <Name>Corten-A 1_5 mm_0_Duplicate_11</Name>
+    <OriginalName>Corten-A 1.5 mm_0_Duplicate_11</OriginalName>
+    <OriginalGeometryName>Solid</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>33.8803</LenX>
+    <LenY>33.880300000000034</LenY>
+    <LenZ>477</LenZ>
+    <Thickness>1.5</Thickness>
+    <PnMaterialID>1</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>791570.STP\Main assembly_Assembly\Corten-A 1.5 mm_0_Duplicate_11\Solid</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>0.7071</M11>
+        <M12>0.7071</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>0</M22>
+        <M23>1</M23>
+        <M24>0</M24>
+        <M31>0.7071</M31>
+        <M32>-0.7071</M32>
+        <M33>0</M33>
+        <M34>0</M34>
+        <OffsetX>-879.3741</OffsetX>
+        <OffsetY>-538.0217</OffsetY>
+        <OffsetZ>554.8267</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+    <CommonBends />
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>12</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>FlatSheetMetal</PartType>
+    <Name>Corten-A 1_5 mm_0_Duplicate_12</Name>
+    <OriginalName>Corten-A 1.5 mm_0_Duplicate_12</OriginalName>
+    <OriginalGeometryName>Solid</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>33.8803</LenX>
+    <LenY>33.8803</LenY>
+    <LenZ>477</LenZ>
+    <Thickness>1.5</Thickness>
+    <PnMaterialID>1</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>791570.STP\Main assembly_Assembly\Corten-A 1.5 mm_0_Duplicate_12\Solid</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>-0.7071</M11>
+        <M12>0.7071</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>0</M22>
+        <M23>1</M23>
+        <M24>0</M24>
+        <M31>0.7071</M31>
+        <M32>0.7071</M32>
+        <M33>0</M33>
+        <M34>0</M34>
+        <OffsetX>904.8087</OffsetX>
+        <OffsetY>-879.3741</OffsetY>
+        <OffsetZ>554.8267</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+    <CommonBends />
+  </DisassemblyPart>
+  <DisassemblyPart>
+    <ID>13</ID>
+    <PartHistory>NotUsed</PartHistory>
+    <PartType>FlatSheetMetal</PartType>
+    <Name>Corten-A 1_5 mm_0_Duplicate_13</Name>
+    <OriginalName>Corten-A 1.5 mm_0_Duplicate_13</OriginalName>
+    <OriginalGeometryName>Solid</OriginalGeometryName>
+    <IsAssemblyName>true</IsAssemblyName>
+    <InstanceNumber>1</InstanceNumber>
+    <LenX>33.880300000000034</LenX>
+    <LenY>33.8803</LenY>
+    <LenZ>477</LenZ>
+    <Thickness>1.5</Thickness>
+    <PnMaterialID>1</PnMaterialID>
+    <BendsCount>0</BendsCount>
+    <Instances>
+      <string>791570.STP\Main assembly_Assembly\Corten-A 1.5 mm_0_Duplicate_13\Solid</string>
+    </Instances>
+    <Matrixes>
+      <Matrix3D>
+        <M11>-0.7071</M11>
+        <M12>-0.7071</M12>
+        <M13>0</M13>
+        <M14>0</M14>
+        <M21>0</M21>
+        <M22>0</M22>
+        <M23>1</M23>
+        <M24>0</M24>
+        <M31>-0.7071</M31>
+        <M32>0.7071</M32>
+        <M33>0</M33>
+        <M34>0</M34>
+        <OffsetX>1246.1611</OffsetX>
+        <OffsetY>904.8087</OffsetY>
+        <OffsetZ>554.8267</OffsetZ>
+        <M44>1</M44>
+      </Matrix3D>
+    </Matrixes>
+    <CommonBends />
+  </DisassemblyPart>
+</ArrayOfDisassemblyPart>
