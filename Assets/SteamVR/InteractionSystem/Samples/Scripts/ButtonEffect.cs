@@ -19,7 +19,6 @@ namespace Valve.VR.InteractionSystem.Sample
 
 		public void OnButtonDown(Hand fromHand)
         {
-            fromHand.TriggerHapticPulse(1000);
 			ColorSelf(downColor);
 		}
 

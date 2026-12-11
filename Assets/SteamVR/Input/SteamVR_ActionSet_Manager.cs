@@ -49,10 +49,10 @@ namespace Valve.VR
 
                 if (changed)
                 {
-                    UpdateActionSetsArray();
+                    UpdateActionSetsArray();//
                 }
 
-                if (rawActiveActionSetArray != null && rawActiveActionSetArray.Length > 0)
+                if (rawActiveActionSetArray != null && rawActiveActionSetArray.Length > 0)//
                 {
                     EVRInputError err = OpenVR.Input.UpdateActionState(rawActiveActionSetArray, activeActionSetSize);
                     if (err != EVRInputError.None)
@@ -88,9 +88,9 @@ namespace Valve.VR
                     if (set.ReadRawSetActive(source))
                     {
                         VRActiveActionSet_t activeSet = new VRActiveActionSet_t();
-                        activeSet.ulActionSet = set.handle;
+                        activeSet.ulActionSet = set.handle; //
                         activeSet.nPriority = set.ReadRawSetPriority(source);
-                        activeSet.ulRestrictedToDevice = SteamVR_Input_Source.GetHandle(source);
+                        activeSet.ulRestrictedToDevice = SteamVR_Input_Source.GetHandle(source); 
 
                         int insertionIndex = 0;
                         for (insertionIndex = 0; insertionIndex < activeActionSetsList.Count; insertionIndex++)
@@ -98,7 +98,7 @@ namespace Valve.VR
                             if (activeActionSetsList[insertionIndex].nPriority > activeSet.nPriority)
                                 break;
                         }
-                        activeActionSetsList.Insert(insertionIndex, activeSet);
+                        activeActionSetsList.Insert(insertionIndex, activeSet); //
                     }
                 }
             }

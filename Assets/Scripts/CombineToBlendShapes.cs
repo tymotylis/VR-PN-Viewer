@@ -10,10 +10,12 @@ public class CombineToBlendShapes : MonoBehaviour
 
 	public void Execute()
 	{
-		SkinnedMeshRenderer skinnedMeshRenderer = GetComponent<SkinnedMeshRenderer>();
+		GameObject child = transform.GetChild(0).gameObject;
+
+		SkinnedMeshRenderer skinnedMeshRenderer = child.GetComponent<SkinnedMeshRenderer>();
 
 		skinnedMeshRenderer.localBounds = baseMesh.bounds;
-
+		
 		Vector3[] deltaVertices = new Vector3[baseMesh.vertexCount];
 		Vector3[] deltaNormals = new Vector3[baseMesh.vertexCount];
 
@@ -22,6 +24,8 @@ public class CombineToBlendShapes : MonoBehaviour
 
 		Vector3[] baseNormals = baseMesh.normals;
 		Vector3[] changeNormals = changeMesh.normals;
+
+		bool hasNormals = baseNormals.Length > 0;
 
 		if (baseVertices.Length != changeVertices.Length)
 		{
@@ -32,10 +36,14 @@ public class CombineToBlendShapes : MonoBehaviour
 		for (int i = 0; i < deltaVertices.Length; i++)
 		{
 			deltaVertices[i] = changeVertices[i] - baseVertices[i];
-			deltaNormals[i] = changeNormals[i] - baseNormals[i];
+			if (hasNormals)
+				deltaNormals[i] = changeNormals[i] - baseNormals[i];
 		}
 
 		baseMesh.ClearBlendShapes();
-		baseMesh.AddBlendShapeFrame("Flat Out", 100, deltaVertices, deltaNormals, null);
+		if (hasNormals) 
+			baseMesh.AddBlendShapeFrame("Flat Out", 100, deltaVertices, deltaNormals, null);
+		else
+			baseMesh.AddBlendShapeFrame("Flat Out", 100, deltaVertices, null, null);
 	}
 }

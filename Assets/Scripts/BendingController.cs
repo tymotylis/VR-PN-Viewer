@@ -23,7 +23,9 @@ public class BendingController : MonoBehaviour
 
     void Update()
     {
-		skinnedMeshRenderer = GetComponent<SkinnedMeshRenderer>();
+		GameObject child = transform.GetChild(0).gameObject;
+
+		skinnedMeshRenderer = child.GetComponent<SkinnedMeshRenderer>();
 
 		if (skinnedMeshRenderer == null)
 		{
@@ -36,7 +38,7 @@ public class BendingController : MonoBehaviour
 
 		if (!hasBlendShapes)
 		{
-
+			finishedAction = true;
 			hasBlendShapes = mesh.blendShapeCount >= 1;
 
 			if (hasBlendShapes)

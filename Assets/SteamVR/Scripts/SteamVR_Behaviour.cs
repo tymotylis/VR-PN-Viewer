@@ -196,7 +196,7 @@ namespace Valve.VR
             PreCull();
         }
 #endif
-
+		
         protected static int lastFrameCount = -1;
         protected void PreCull()
         {
@@ -208,7 +208,7 @@ namespace Valve.VR
                 SteamVR_Input.OnPreCull();
             }
         }
-
+		
         protected void FixedUpdate()
         {
             SteamVR_Input.FixedUpdate();
@@ -223,7 +223,7 @@ namespace Valve.VR
         {
             SteamVR_Input.Update();
         }
-
+		
         protected void OnQuit(VREvent_t vrEvent)
         {
 #if UNITY_EDITOR

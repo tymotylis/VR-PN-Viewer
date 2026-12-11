@@ -365,7 +365,7 @@ namespace Valve.VR
         /// </summary>
         public static void UpdateNonVisualActions()
         {
-            if (initialized == false)
+			if (initialized == false)
                 return;
 
             SteamVR_ActionSet_Manager.UpdateActionStates();

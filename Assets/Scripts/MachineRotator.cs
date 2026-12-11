@@ -7,13 +7,16 @@ namespace Valve.VR.InteractionSystem
 	[RequireComponent(typeof(VelocityEstimator))]
 	public class MachineRotator : MonoBehaviour
 	{
-		public ushort hapticUnitPerRotationAngle;
+		public ushort hapticFrequencyMultiplier;
 		public float slowDownTime;
 		public float constraintStep = 90;
 		public float constraintSnapDistance = 10;
 		public float angularDrag;
 		public float speed;
 		public bool snapToConstraints;
+		public float releaseSpeedMultiplier;
+		public float currentMeshSize;
+		public float hapticUnitPerMetricUnit;
 
 		private Rigidbody rb;
 		private Quaternion startObjectRotation;
@@ -22,6 +25,7 @@ namespace Valve.VR.InteractionSystem
 		private Vector3 velocityEstimation;
 		private bool attached;
 		private VelocityEstimator velocityEstimator;
+		private float t;
 
 		protected Hand.AttachmentFlags attachmentFlags = Hand.AttachmentFlags.DetachFromOtherHand;
 
@@ -52,6 +56,7 @@ namespace Valve.VR.InteractionSystem
 		protected virtual void OnAttachedToHand(Hand hand)
 		{
 			attached = true;
+			TutorialState.wantedTutorialState = TutorialStates.modelRotating;
 
 			startObjectRotation = transform.rotation;
 			startHandDirection = Quaternion.LookRotation((hand.transform.position - transform.position).normalized);
@@ -62,16 +67,30 @@ namespace Valve.VR.InteractionSystem
 
 		protected virtual void HandAttachedUpdate(Hand hand)
 		{
+
 			Quaternion currentHandDirection = Quaternion.LookRotation((hand.transform.position - transform.position).normalized);
 			Quaternion directionRotation = (currentHandDirection * Quaternion.Inverse(startHandDirection));
-			directionRotation = Quaternion.Euler(directionRotation.eulerAngles * speed);
-			directionRotation = Quaternion.Euler(0, directionRotation.eulerAngles.y, 0);
+
+			float angles = directionRotation.eulerAngles.y ;
+			if (angles > 180)
+			{
+				angles = angles - 360;
+			}
+
+			angles *= speed;
+
+			if (Mathf.Abs(angles) >= 40)
+			{
+				TutorialState.wantedTutorialState = TutorialStates.modeSwitching;
+			}
+			directionRotation = Quaternion.Euler(0, angles, 0);
+
 			Quaternion unsnappedRotation = directionRotation * startObjectRotation;
 
 			//Quaternion snappedRotation = SnapRotation(unsnappedRotation, snapType);
 
 			// Haptics
-			//RotationBasedHaptics(hand, snappedRotation, transform.localRotation);
+			RotationBasedHaptics(hand, unsnappedRotation, transform.localRotation);
 
 			
 			transform.localRotation = unsnappedRotation;
@@ -99,10 +118,10 @@ namespace Valve.VR.InteractionSystem
 			Quaternion rotationChange = rotation1 * Quaternion.Inverse(rotation2);
 
 			float forceMagnitude = Quaternion.Angle(Quaternion.identity, rotationChange);
-			float haptic = forceMagnitude * hapticUnitPerRotationAngle;
+			float strength = Mathf.Clamp(forceMagnitude * currentMeshSize / 100, 0, 1);
 
-			if (haptic > 1)
-				hand.TriggerHapticPulse((ushort)haptic);
+			if (strength > 0.01)
+				hand.TriggerHapticPulse(0.1f, 100, strength); //time, speed 0-200, weight 0-1
 		}
 
 		protected virtual void OnDetachedFromHand(Hand hand)
@@ -112,21 +131,31 @@ namespace Valve.VR.InteractionSystem
 			if (snapToConstraints)
 				transform.rotation = SnapRotation(transform.rotation);
 
-			/*
-			float velocity = (velocityEstimation * Time.fixedDeltaTime).magnitude;
-			float drag = angularDrag * Time.fixedDeltaTime;
-			Vector3 fullChange = velocityEstimation * (0.5f * velocity + ((velocity * velocity) / (2f * drag)));
-			Debug.Log("Estimated Final: " + (transform.localRotation * Quaternion.Euler(fullChange)).eulerAngles);*/
+			velocityEstimator.FinishEstimatingVelocity();
+			velocityEstimation = velocityEstimator.GetAngularVelocityEstimate();
+			t = 1;
+
+			//float velocity = (velocityEstimation * Time.fixedDeltaTime).magnitude;
+			//float drag = angularDrag * Time.fixedDeltaTime;
+			//Vector3 fullChange = velocityEstimation * (0.5f * velocity + ((velocity * velocity) / (2f * drag)));
+			//Debug.Log("Estimated Final: " + (transform.localRotation * Quaternion.Euler(fullChange)).eulerAngles);
 		}
 
 		private void FixedUpdate()
 		{
 			if (!attached)
 			{
-				Vector3 rotation = velocityEstimation * Time.fixedDeltaTime;
-				transform.localRotation = Quaternion.Euler(rotation) * transform.localRotation;
+				if (t > 0)
+				{
+					Vector3 rotation = (velocityEstimation * t) * Time.fixedDeltaTime * releaseSpeedMultiplier;
+					transform.localRotation = Quaternion.Euler(rotation) * transform.localRotation;
 
-				velocityEstimation -= velocityEstimation * angularDrag * Time.fixedDeltaTime;
+					t -= angularDrag * Time.fixedDeltaTime;
+
+					if (t < 0)
+						t = 0;
+				}
+				
 			}
 		}
 	}

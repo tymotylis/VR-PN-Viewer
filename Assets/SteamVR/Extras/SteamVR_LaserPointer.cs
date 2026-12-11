@@ -1,6 +1,7 @@
 ﻿//======= Copyright (c) Valve Corporation, All rights reserved. ===============
 using UnityEngine;
 using System.Collections;
+using Valve.VR.InteractionSystem;
 
 namespace Valve.VR.Extras
 {
@@ -24,14 +25,17 @@ namespace Valve.VR.Extras
         public event PointerEventHandler PointerOut;
         public event PointerEventHandler PointerClick;
 		public SteamVR_LaserPointer otherLaser;
-		public bool laserOn;
 
+		Hand hand;
         Transform previousContact = null;
 
 
         private void Start()
         {
-            if (pose == null)
+			hand = GetComponent<Hand>();
+
+
+			if (pose == null)
                 pose = this.GetComponent<SteamVR_Behaviour_Pose>();
             if (pose == null)
                 Debug.LogError("No SteamVR_Behaviour_Pose component found on this object");
@@ -90,25 +94,12 @@ namespace Valve.VR.Extras
                 PointerOut(this, e);
         }
 
-		public void TurnLaserOn(bool on)
-		{
-			if (on && otherLaser.laserOn)
-			{
-				otherLaser.TurnLaserOn(false);
-			}
-
-			laserOn = on;
-		}
         
         private void Update()
         {
-			pointer.SetActive(laserOn);
+			bool laserOn = hand.isMainHand;
 
-			if (!laserOn && interactWithUI.GetStateUp(pose.inputSource))
-			{
-				TurnLaserOn(true);
-				return;
-			}
+			pointer.SetActive(laserOn);
 
 			if (!laserOn)
 			{

@@ -72,11 +72,12 @@ namespace Valve.VR.InteractionSystem.Sample
             {
                 for (int actionIndex = 0; actionIndex < SteamVR_Input.actionsIn.Length; actionIndex++)
                 {
+					Debug.Log(actionIndex);
                     ISteamVR_Action_In action = SteamVR_Input.actionsIn[actionIndex];
                     if (action.GetActive(hand.handType))
                     {
                         ControllerButtonHints.ShowButtonHint(hand, action);
-                        yield return new WaitForSeconds(1.0f);
+                        yield return new WaitForSeconds(3.0f);
                         ControllerButtonHints.HideButtonHint(hand, action);
                         yield return new WaitForSeconds(0.5f);
                     }

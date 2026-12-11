@@ -75,11 +75,13 @@ namespace Valve.VR.InteractionSystem
         public float noSteamVRFallbackMaxDistanceNoItem = 10.0f;
         public float noSteamVRFallbackMaxDistanceWithItem = 0.5f;
         private float noSteamVRFallbackInteractorDistance = -1.0f;
+		public bool isMainHand;
 
-        public GameObject renderModelPrefab;
+		public GameObject renderModelPrefab;
         protected List<RenderModel> renderModels = new List<RenderModel>();
         protected RenderModel mainRenderModel;
         protected RenderModel hoverhighlightRenderModel;
+		
 
         public bool showDebugText = false;
         public bool spewDebugText = false;
@@ -800,6 +802,10 @@ namespace Valve.VR.InteractionSystem
         //-------------------------------------------------
         protected virtual IEnumerator Start()
         {
+			if (handType == SteamVR_Input_Sources.RightHand)
+			{
+				isMainHand = true;
+			}
             // save off player instance
             playerInstance = Player.instance;
             if (!playerInstance)
@@ -927,14 +933,23 @@ namespace Valve.VR.InteractionSystem
                 if (hoveringOverAttached)
                     continue;
 
-                // Occupied by another hand, so we can't touch it
+				// Occupied by another hand, so we can't touch it
 
-                //if (otherHand && otherHand.hoveringInteractable == contacting)
-                    //continue;
+				//if (otherHand && otherHand.hoveringInteractable == contacting)
+				//continue;
 
-                // Best candidate so far...
-                float distance = collider.bounds.size.x * collider.bounds.size.y * collider.bounds.size.z;////
-                if (distance < closestDistance)
+				// Best candidate so far...
+				// float distance = collider.bounds.size.x * collider.bounds.size.y * collider.bounds.size.z;////
+				Vector3 closestPoint = collider.ClosestPointOnBounds(hoverPosition);
+
+				float pointDistance = Vector3.Distance(closestPoint, hoverPosition); // the bigger the better
+				float size = collider.bounds.size.x * collider.bounds.size.y * collider.bounds.size.z; // the smaller the better
+				//size = Mathf.Pow(size, 1 / 3);
+
+				float distance = size - pointDistance;
+
+
+				if (size < closestDistance)
                 {
                     closestDistance = distance;
                     closestInteractable = contacting;
@@ -1081,6 +1096,12 @@ namespace Valve.VR.InteractionSystem
         //-------------------------------------------------
         protected virtual void Update()
         {
+			if (SteamVR_Input.GetStateDown("GrabPinch", handType))
+			{
+				isMainHand = true;
+				otherHand.isMainHand = false;
+			}
+
             UpdateNoSteamVRFallback();
 
             GameObject attachedObject = currentAttachedObject;
@@ -1396,14 +1417,24 @@ namespace Valve.VR.InteractionSystem
 
         public void TriggerHapticPulse(ushort microSecondsDuration)
         {
-            float seconds = (float)microSecondsDuration / 1000000f;
+			float seconds = (float)microSecondsDuration / 1000000f;
             hapticAction.Execute(0, seconds, 1f / seconds, 1, handType);
         }
 
         public void TriggerHapticPulse(float duration, float frequency, float amplitude)
         {
-            hapticAction.Execute(0, duration, frequency, amplitude, handType);
+			hapticAction.Execute(0, duration, frequency, amplitude, handType);
+
+			StopCoroutine("ControlPulse()");
+			StartCoroutine(ControlPulse(duration));
         }
+
+		private IEnumerator ControlPulse(float seconds)
+		{
+			yield return new WaitForSeconds(seconds);
+
+			hapticAction.Execute(0, 0.01f, 1, 0.01f, handType);
+		}
 
         public void ShowGrabHint()
         {

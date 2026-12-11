@@ -63,7 +63,14 @@ namespace Valve.VR
             RemoveHandlers();
         }
 
-        protected void AddHandlers()
+		public void ResetHandlers(SteamVR_Input_Sources inputSource)
+		{
+			RemoveHandlers();
+			this.inputSource = inputSource;
+			AddHandlers();
+		}
+
+		protected void AddHandlers()
         {
             singleAction[inputSource].onUpdate += SteamVR_Behaviour_Single_OnUpdate;
             singleAction[inputSource].onChange += SteamVR_Behaviour_Single_OnChange;

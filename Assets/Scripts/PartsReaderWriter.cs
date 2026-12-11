@@ -26,15 +26,45 @@ namespace WiCAM.Pn4000.Geometry3D.Model3D.Assembly
 			}
 		}
 
+		private static string objectData;
+
 		public static List<DisassemblyPart> LoadDisassemblyParts(string path)
 		{
-			Debug.Log(path);
+			path += @"\Parts.xml";
 
+			objectData = LoadFile(path);
+
+			var serializer = new XmlSerializer(typeof(List<DisassemblyPart>));
+			using (TextReader reader = new StringReader(objectData))
+			{
+				return (List < DisassemblyPart >)serializer.Deserialize(reader);
+			}
+
+			/*
 			using (FileStream ReadFileStream = new FileStream(path, FileMode.Open, FileAccess.Read, FileShare.Read))
 			{
 				XmlSerializer SerializerObj = new XmlSerializer(typeof(List<DisassemblyPart>));
 				return (List<DisassemblyPart>)SerializerObj.Deserialize(ReadFileStream);
-			}
+			}*/
+		}
+
+		private static string LoadFile(string path)
+		{
+			/*
+			UnityWebRequest loader = UnityWebRequest.Get(path);
+			yield return loader.SendWebRequest(); // Takes a shit load amount of the time
+			return loader.downloadHandler.text;
+			if (loader.isNetworkError || loader.isHttpError)
+				Debug.Log(loader.error);
+			else
+				Debug.Log(loader.downloadHandler.text);*/
+
+			StreamReader reader = new StreamReader(path);
+			string result = reader.ReadToEnd();
+
+			reader.Close();
+
+			return result;
 		}
 	}
 }

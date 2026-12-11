@@ -7,37 +7,44 @@ using Valve.VR.InteractionSystem;
 
 public class DisassemblyModelLoader : MonoBehaviour
 {
-	public enum ColliderType { BoxCollider, MeshCollider }
-
 	public Vector3 positionOffset;
 	public GameObject unbendablePartPrefab;
 	public GameObject bendablePartPrefab;
 	public GameObject holderPrefab;
 	public GameObject pivotPrefab;
-	public ColliderType colliderType;
 	[HideInInspector]
 	public ColorType currentColorType;
 	public GameObject[] enableDuringModelShow;
 	public ColorType defaultColorType;
+	public Vector3 modelBarrierPoint;
+	public float minHighestPoint;
+	public float rotateSphereMargin;
+	public GlobalHaptics globalHaptics;
 
 	private PartHighlighter partHighlighter;
 	private GameObject currentModel;
 	private GameObject holder;
+	private bool isGeneratingParts;
 
 	private void Start()
 	{
 		currentColorType = defaultColorType;
 		SwitchShowGameobjects(false);
+
 	}
 
 	public void LoadModel(DisassemblyModel model)
 	{
 		ClearModel();
 
-		GameObject holder = GenerateParts(model.path);
-		SwitchShowGameobjects(true);
+		System.DateTime before = System.DateTime.Now;
+		Debug.Log("Model Load Start");
 
-		currentModel = holder;
+		GenerateParts(model.path);
+
+		System.DateTime after = System.DateTime.Now;
+		System.TimeSpan duration = after.Subtract(before);
+		Debug.Log("Model Load End, duration: " + duration.Seconds);
 	}
 
 	private void SwitchShowGameobjects(bool enable)
@@ -50,7 +57,7 @@ public class DisassemblyModelLoader : MonoBehaviour
 
 	public void EnableCategory(int num)
 	{
-		if (partHighlighter != null)
+		if (partHighlighter != null && !isGeneratingParts)
 			partHighlighter.visibilityCategories.EnableCategory(num);
 	}
 
@@ -62,7 +69,15 @@ public class DisassemblyModelLoader : MonoBehaviour
 
 	public void SwapInspectionType()
 	{
-		partHighlighter.SwapInspectionType();
+		if (TutorialState.currentTutorialState < TutorialStates.modeSwitching) return;
+
+		TutorialState.wantedTutorialState = TutorialStates.partAttaching;
+		if (partHighlighter != null)
+		{
+			partHighlighter.SwapInspectionType();
+			globalHaptics.Trigger(0);
+		}
+			
 	}
 
 	public void ColorParts(int colorType)
@@ -90,97 +105,147 @@ public class DisassemblyModelLoader : MonoBehaviour
 	}
 
 
-	private GameObject GenerateParts(string folderName)
+	private void GenerateParts(string folderPath)
 	{
+		isGeneratingParts = true;
 
 		Transform pivotHolder = Instantiate(pivotPrefab).transform;
 
-		
-		pivotHolder.gameObject.name = folderName;
 
-		string fullPath = "Assets/Resources/" + folderName + "/Parts.xml";
-		List<DisassemblyPart> parts = PartsReaderWriter.LoadDisassemblyParts(fullPath);
+		pivotHolder.gameObject.name = folderPath;
 
-		Vector3 vectorSum = Vector3.zero;
-		int numOfEntries = 0;
+		List<DisassemblyPart> parts = PartsReaderWriter.LoadDisassemblyParts(folderPath);
+
+		Bounds sumBounds = new Bounds();
 
 		holder = Instantiate(holderPrefab);
 		partHighlighter = holder.GetComponent<PartHighlighter>();
 		holder.gameObject.name = "object";
 
-		foreach (DisassemblyPart part in parts)
+		List<PickupInspection> inspections = new List<PickupInspection>();
+
+		foreach (DisassemblyPart part in parts) //Scrolling through parts
 		{
-			//if (part.InstanceNumber == 1)
-				//continue;
-
-			for (int i = 0; i < part.InstanceNumber; i++)
+			for (int i = 0; i < part.InstanceNumber; i++) //Scrolling through part (id) instances
 			{
-				/*Matrix3D matrix3D = part.Matrixes[i];
-				Vector3 position = matrix3D.ExtractPosition();
-				Quaternion rotation = matrix3D.ExtractRotation();*/
+				//Regular mesh generation
+				string path = folderPath + "/" + part.ID.ToString() + "_" + i + ".obj";
 
-				GameObject model = Resources.Load<GameObject>(folderName + "/" + part.ID.ToString() + "_" + i);
-				Mesh mesh = model.GetComponentInChildren<MeshFilter>(true).sharedMesh;
 
-				GameObject partObject = Instantiate(unbendablePartPrefab, Vector3.zero, Quaternion.identity, holder.transform);
-				partObject.name = string.Format("Part ID:{0}, num:{1}", part.ID, i);
-				PickupInspection pickupInspection = partObject.GetComponent<PickupInspection>();
-				partObject.GetComponent<PickupInspection>().baseMesh = mesh;
+				//yield return new WaitUntil(() => obj.mesh != null);
+				//Debug.Log("path end 2" + " " + Time.time);
+				Mesh mesh = OriginalObjImporter.LoadMesh(path);
+
+				Mesh changeMesh = null;
+
+				//If Included, change (bend) mesh generation
 				if (part.PartType == DisassemblyPartType.UnfoldableSheetMetal)
 				{
-					Mesh changeMesh = Resources.Load<GameObject>(folderName + "/" + part.ID.ToString() + "_" + i + "_unfold").GetComponentInChildren<MeshFilter>(true).sharedMesh;
+					path = folderPath + "/" + part.ID.ToString() + "_" + i + "_unfold" + ".obj";
+					//yield return new WaitUntil(() => obj.mesh != null);
+					changeMesh = OriginalObjImporter.LoadMesh(path);
+				}
+
+				//Holder GameObject Instantation, and mesh setup
+				GameObject partObject = Instantiate(unbendablePartPrefab, Vector3.zero, Quaternion.identity, holder.transform);
+				partObject.name = string.Format("Part ID:{0}, num:{1}", part.ID, i);
+
+				PickupInspection pickupInspection = partObject.GetComponent<PickupInspection>();
+				partObject.GetComponent<PickupInspection>().baseMesh = mesh;
+				if (part.PartType == DisassemblyPartType.UnfoldableSheetMetal && changeMesh != null)
 					pickupInspection.changeMesh = changeMesh;
-
-					//partObject.GetComponent<CombineToBlendShapes>().Execute();
-				}
-
-				
-
 				partObject.GetComponent<PartInfo>().disassemblyPart = part;
-				pickupInspection.partHighlighter = partHighlighter;
-				pickupInspection.LoadRenderer(false);
-				if (colliderType == ColliderType.BoxCollider)
-				{
-					partObject.AddComponent<BoxCollider>();
-				}
-				else if (colliderType == ColliderType.MeshCollider)
-				{
-					MeshCollider meshCollider = partObject.AddComponent<MeshCollider>();
-					meshCollider.sharedMesh = mesh;
-					meshCollider.convex = true;
-				}
-
-
 				
-				Vector3 center = mesh.bounds.center / 1000;
-				vectorSum += center;
-				numOfEntries++;
+
+				partObject.transform.localPosition = Vector3.zero;
+				partObject.transform.localRotation = Quaternion.identity;
+				pickupInspection.gameObject.SetActive(true);
+				inspections.Add(pickupInspection);
+				
+			}
+		}
+
+		//Renderer and collider setup
+		foreach (PickupInspection pickup in inspections)
+		{
+			GameObject child = new GameObject();
+			child.transform.parent = pickup.gameObject.transform;
+			child.layer = 13;
+
+			Bounds bounds = pickup.LoadRenderer(false);
+
+			BoxCollider collider = child.AddComponent<BoxCollider>();
+
+			pickup.gameObject.transform.localPosition = bounds.center;
+			pickup.origin = bounds.center;
+			pickup.volume = bounds.size.x * bounds.size.y * bounds.size.z;
+			child.transform.localPosition = -bounds.center;
+			
+
+			pickup.partHighlighter = partHighlighter;
+
+			if (sumBounds == new Bounds(Vector3.zero, Vector3.zero))
+			{
+				sumBounds = bounds;
+			}
+			else
+			{
+				sumBounds = CombineBounds(sumBounds, new Bounds(bounds.center, bounds.size));
 			}
 		}
 
 		partHighlighter.StartUp();
-
 		partHighlighter.pivotHolder = pivotHolder.gameObject;
 		partHighlighter.disassemblyModelLoader = this;
-		partHighlighter.ChangeInspectionMode(PartHighlighter.InspectionType.ModelInspection);
+		partHighlighter.ChangeInspectionMode(InspectionType.ModelInspection);
 		partHighlighter.ColorParts(currentColorType);
-		
 
-		Vector3 midPointHeightOffset = new Vector3(0, 1, 0);
+
 		Quaternion rotation = Quaternion.Euler(new Vector3(-90, 90, 0)); ;
 
-		holder.transform.position = -(vectorSum / numOfEntries);
-		
-		holder.transform.localScale = new Vector3(0.001f, 0.001f, 0.001f);
+		sumBounds.extents = rotation * sumBounds.extents;
 
-		pivotHolder.position = midPointHeightOffset;
-		pivotHolder.transform.position += positionOffset;
+		holder.transform.position = -(sumBounds.center);
+
+		//holder.transform.localScale = new Vector3(0.001f, 0.001f, 0.001f);
+
+		float diagonal = Mathf.Sqrt(Mathf.Pow(sumBounds.extents.x, 2) + Mathf.Pow(sumBounds.extents.z, 2));
+		pivotHolder.position = modelBarrierPoint + new Vector3(0, sumBounds.extents.y, diagonal);
+		
+
+		pivotHolder.GetComponent<SphereCollider>().radius = diagonal + rotateSphereMargin;
+		pivotHolder.GetComponent<MachineRotator>().speed = pivotHolder.GetComponent<MachineRotator>().speed * (2 * Mathf.PI * diagonal);
+		pivotHolder.GetComponent<MachineRotator>().currentMeshSize = sumBounds.size.x * sumBounds.size.y * sumBounds.size.z;
+
+		float highestPoint = pivotHolder.position.y + sumBounds.extents.y;
+		if (highestPoint < minHighestPoint)
+		{
+			pivotHolder.position += new Vector3(0, minHighestPoint - highestPoint, 0);
+		}
+
 
 		holder.transform.SetParent(pivotHolder, false);
 		pivotHolder.rotation = rotation;
 
 
-		return pivotHolder.gameObject;
+		currentModel = pivotHolder.gameObject;
+		SwitchShowGameobjects(true);
+		isGeneratingParts = false;
+	}
+
+	private Bounds CombineBounds(Bounds boundsA, Bounds boundsB)
+	{
+		float xLow = Mathf.Min(boundsA.min.x, boundsA.max.x, boundsB.min.x, boundsB.max.x);
+		float xHigh = Mathf.Max(boundsA.min.x, boundsA.max.x, boundsB.min.x, boundsB.max.x);
+		float yLow = Mathf.Min(boundsA.min.y, boundsA.max.y, boundsB.min.y, boundsB.max.y);
+		float yHigh = Mathf.Max(boundsA.min.y, boundsA.max.y, boundsB.min.y, boundsB.max.y);
+		float zLow = Mathf.Min(boundsA.min.z, boundsA.max.z, boundsB.min.z, boundsB.max.z);
+		float zHigh = Mathf.Max(boundsA.min.z, boundsA.max.z, boundsB.min.z, boundsB.max.z);
+
+		Bounds returnBounds = new Bounds();
+		returnBounds.SetMinMax(new Vector3(xLow, yLow, zLow), new Vector3(xHigh, yHigh, zHigh));
+
+		return returnBounds;
 	}
 
 	public static Matrix4x4 ConvertMatrix(Matrix3D matrix3D)

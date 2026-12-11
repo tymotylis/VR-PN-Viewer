@@ -2,6 +2,7 @@
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
+using System.IO;
 
 public class ChoiceSetup : MonoBehaviour
 {
@@ -11,10 +12,12 @@ public class ChoiceSetup : MonoBehaviour
 
     public void Setup(DisassemblyModel setup, int number = -1)
 	{
+		string name = Path.GetFileName(setup.path);
+
 		if (number == -1)
-			text.text = setup.path;
+			text.text = name;
 		else
-			text.text = string.Format("{0} ({1})", setup.path, number);
+			text.text = string.Format("{0} ({1})", name, number);
 		Mesh mesh = setup.previewMesh;
 
 		if (mesh == null) return;

@@ -11,6 +11,7 @@ TagManager:
   - RightHandFillPart
   - LeftHandToolTip
   - RightHandToolTip
+  - ToolTip
   layers:
   - Default
   - TransparentFX
@@ -24,9 +25,9 @@ TagManager:
   - RightHandToolTip
   - LeftHandPart
   - RightHandPArt
-  - 
-  - 
-  - 
+  - static
+  - InspectionParts
+  - Hand
   - 
   - 
   - 

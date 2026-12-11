@@ -21,11 +21,11 @@ namespace Valve.VR.InteractionSystem
 			Hide();
 		}
 
-		public void Show(DisassemblyPart disassemblyPart)
+		public void Show(DisassemblyPart disassemblyPart) //Distributes DisassemblyPart Data, and shows the tooltip
 		{
-			if (disassemblyPart.InstanceNumber > 1)
-				title.text = string.Format("{0}(x{1})", disassemblyPart.Name, disassemblyPart.InstanceNumber);
-			else
+			//if (disassemblyPart.InstanceNumber > 1)
+			//	title.text = string.Format("{0}(x{1})", disassemblyPart.Name, disassemblyPart.InstanceNumber);
+			//else
 				title.text = string.Format("{0}", disassemblyPart.Name);
 
 			dimensions.text = string.Format("{0}x{1}x{2}mm", 
@@ -38,10 +38,7 @@ namespace Valve.VR.InteractionSystem
 			else
 				numOfBends.text = "";
 
-			if (disassemblyPart.PartType != DisassemblyPartType.Unknown)
-				partType.text = string.Format("{0}", disassemblyPart.PartType);
-			else
-				partType.text = "";
+			partType.text = string.Format("{0}", disassemblyPart.PartType);
 
 			if (disassemblyPart.Thickness > 0)
 				thickness.text = string.Format("{0}mm thickness", disassemblyPart.Thickness);
@@ -51,12 +48,12 @@ namespace Valve.VR.InteractionSystem
 			holderPanel.SetActive(true);
 		}
 
-		public void AvoidCollider()
+		public void AvoidCollider() //Moves out of the way of the held model
 		{
 			holderPanel.transform.localPosition = new Vector3(0, 0, 0);
 		}
 
-		public void Hide()
+		public void Hide() //Hides the tooltip
 		{
 			holderPanel.SetActive(false);
 		}
